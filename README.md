@@ -259,5 +259,6 @@ O RocketTui foi feito para ser simples de customizar. Ideias legais para evoluir
 - temas de cores
 - mais layouts de cards
 - importadores automáticos
+- porte para Rust
 
 Se você curtiu a ideia, deixa uma ⭐ no repositório e monta sua vitrine retrô no terminal.
