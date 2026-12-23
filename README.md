@@ -260,5 +260,6 @@ O RocketTui foi feito para ser simples de customizar. Ideias legais para evoluir
 - mais layouts de cards
 - importadores automáticos
 - porte para Rust
+- mudança de idioma para inglês
 
 Se você curtiu a ideia, deixa uma ⭐ no repositório e monta sua vitrine retrô no terminal.
