@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "stardew-valley",
+      "name": "Stardew Valley",
+      "genre": "Sim / Fazenda",
+      "source": "steam",
+      "appid": "413150",
+      "command": "",
+      "art": "builtin:farm",
+      "description": "Cultive, pesque e reconstrua a fazenda do avô no vale.",
+      "favorite": true
+    },
+    {
+      "id": "hollow-knight",
+      "name": "Hollow Knight",
+      "genre": "Metroidvania",
+      "source": "steam",
+      "appid": "367520",
+      "command": "",
+      "art": "builtin:knight",
+      "description": "Explore Hallownest, um reino subterrâneo de insetos e segredos.",
+      "favorite": false
+    },
+    {
+      "id": "terraria",
+      "name": "Terraria",
+      "genre": "Sandbox / Aventura",
+      "source": "steam",
+      "appid": "105600",
+      "command": "",
+      "art": "builtin:terrain",
+      "description": "Minere, construa e enfrente chefes em um mundo 2D infinito.",
+      "favorite": false
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "genre": "Plataforma",
+      "source": "steam",
+      "appid": "504230",
+      "command": "",
+      "art": "builtin:mountain",
+      "description": "Escale a montanha Celeste com controles precisos e muita determinação.",
+      "favorite": false
+    },
+    {
+      "id": "vampire-survivors",
+      "name": "Vampire Survivors",
+      "genre": "Bullet Heaven",
+      "source": "steam",
+      "appid": "1794680",
+      "command": "",
+      "art": "builtin:survivors",
+      "description": "Sobreviva a hordas enquanto suas armas evoluem sozinhas.",
+      "favorite": false
+    },
+    {
+      "id": "balatro",
+      "name": "Balatro",
+      "genre": "Deckbuilding / Roguelike",
+      "source": "steam",
+      "appid": "2379780",
+      "command": "",
+      "art": "builtin:cards",
+      "description": "Combine cartas de poker e multiplicadores para quebrar a banca.",
+      "favorite": false
+    },
+    {
+      "id": "papers-please",
+      "name": "Papers, Please",
+      "genre": "Narrativa / Sim",
+      "source": "steam",
+      "appid": "239030",
+      "command": "",
+      "art": "builtin:booth",
+      "description": "Inspecione documentos na fronteira e decida quem entra.",
+      "favorite": false
+    },
+    {
+      "id": "custom-demo",
+      "name": "Comando Customizado",
+      "genre": "Exemplo / RetroArch",
+      "source": "cmd",
+      "appid": "",
+      "command": "echo \"Aqui entra seu comando: retroarch -L core.so jogo.rom\"",
+      "art": "builtin:arcade",
+      "description": "Exemplo de jogo lançado por comando arbitrário (editável com 'e').",
+      "favorite": false
+    }
+  ]
+}

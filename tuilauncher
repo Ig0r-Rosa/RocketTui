@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""Entry point for RocketTui."""
+
+from tuilauncher_app.main import main
+
+raise SystemExit(main())
